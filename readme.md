@@ -12,7 +12,7 @@
 <hr>
 
 ## About me 🙂
-I am a Brazilian full-stack developer. I'm also an AI enthusiast interested in the fields *of intelligent agents*, *evolutionary computing*, and *machine learning*.
+I am a Brazilian full-stack engineer. I like to solve problems and build solutions. I am an AI lover, interested in the fields *of intelligent agents*, *evolutionary computing*, and *machine learning*.
 ### Education 📚
 - Bachelor's in Computer Engineering 💻
 ### My main interests are ❤️
