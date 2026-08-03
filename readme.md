@@ -21,7 +21,7 @@ I am a Brazilian full-stack engineer. I like to solve problems and build solutio
 ### Hobbies 🚴‍♂️
  - Soccer :soccer:
  - Guitar :guitar:
- - Videogames: :video_game:
+ - Video games: :video_game:
 
 ## Things I'm writing ✍️ 📓
  - [Reuse a MongoDB connection with NodeJS](https://dev.to/denysmenfredy/reuse-a-mongodb-connection-with-nodejs-16d)
@@ -30,8 +30,8 @@ I am a Brazilian full-stack engineer. I like to solve problems and build solutio
 <!-- <details> -->
 <!--  <summary><b>Stats</b></summary> -->
  <div>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/?username=DenysMenfredy&count_private=true&theme=dracula&layout=compact&showicons=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DenysMenfredy&theme=dracula&layout=compact&show_icons=true" />
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/?username=DenysMenfredy&count_private=true&theme=dracula&layout=compact&showicons=true" />
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=DenysMenfredy&theme=dracula&layout=compact&show_icons=true" />
 </div>
 <!--  </details> -->
 <!--  [![My Contribution Stats](https://github-contribution-stats.vercel.app/api/?username=DenysMenfredy&theme=dracula)](https://github.com/DenysMenfredy/github-contribution-stats/) -->
@@ -41,11 +41,11 @@ I am a Brazilian full-stack engineer. I like to solve problems and build solutio
 <!--  <summary><b>Skills 🚀</b></summary> -->
  
  <img align="left" alt="Python logo" src="https://img.icons8.com/color/48/000000/python--v1.png" />
- <img align="left" alt="Javascript logo" src="https://img.icons8.com/color/48/000000/javascript--v2.png" />
+ <img align="left" width="48" height="48" alt="Typescript Logo" src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/48/external-typescript-an-open-source-programming-language-developed-and-maintained-by-microsoft-logo-color-tal-revivo.png" />
  <img align="left" alt="Node JS logo" src="https://img.icons8.com/color/48/000000/nodejs.png" />
  <img align="left" alt="Vue JS logo" src="https://img.icons8.com/fluency/48/vuejs.png" />
  <img align="left" alt="React JS logo" src="https://img.icons8.com/office/48/000000/react.png" />
- <img align="left" alt="Tensorflow Logo" src="https://img.icons8.com/color/48/000000/tensorflow.png" />
+ <img align="left" width="48" height="48" src="https://img.icons8.com/fluency/48/pytorch.png" alt="pytorch"/>
  <img align="left" alt="PostgreSQL logo" src="https://img.icons8.com/color/48/000000/postgreesql.png" />
  <img align="left" alt="MongoDB logo" src="https://img.icons8.com/color/48/000000/mongodb.png" />
 <!-- </details> -->
