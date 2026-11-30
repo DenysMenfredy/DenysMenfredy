@@ -21,12 +21,12 @@ I am a Brazilian full-stack engineer. I like to solve problems and build solutio
 ### Hobbies 🚴‍♂️
  - Soccer :soccer:
  - Guitar :guitar:
- - Video games: :video_game:
+ - Video games:video_game:
 
 ## Things I'm writing ✍️ 📓
- - [Reuse a MongoDB connection with NodeJS](https://dev.to/denysmenfredy/reuse-a-mongodb-connection-with-nodejs-16d)
+- [My blog](https://denysmenfredy.github.io/blog) 
 
-  ## My GitHub Stats 📊
+## My GitHub Stats 📊
 <!-- <details> -->
 <!--  <summary><b>Stats</b></summary> -->
  <div>
